@@ -1,0 +1,4 @@
+a=input("enter the number")
+if a ==0:
+    return 5
+    return 2
