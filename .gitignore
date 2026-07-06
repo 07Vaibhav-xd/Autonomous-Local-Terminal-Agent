@@ -1,1 +1,4 @@
 .venv/
+*.ipynb
+tempCodeRunnerFile*
+__pycache__/
